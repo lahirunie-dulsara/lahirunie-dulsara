@@ -10,9 +10,7 @@
 
 I'm a Biomedical Engineering undergraduate at the University of Moratuwa with a strong interest in developing innovative engineering solutions at the intersection of electronics, intelligent systems, and healthcare.
 
-My interests span **biosignal processing, embedded systems, computer vision, and machine learning**, with a particular passion for combining hardware and software to build practical, human-centered technologies.
-
-Currently, I'm working as a **Research and Development Intern at VeroxLabs (Pvt) Ltd.**, contributing to software development, firmware development, and PCB debugging. I'm also exploring EEG-based deep learning approaches for target speaker extraction as part of my final-year research.
+My interests span **Bio Signal Processing, computer vision, and machine learning**, with a particular passion for combining hardware and software to build practical, human-centered technologies.
 
 I enjoy taking on challenges, learning new technologies, and collaborating with people from different backgrounds to turn ideas into meaningful solutions.
 
@@ -33,7 +31,6 @@ I enjoy taking on challenges, learning new technologies, and collaborating with 
 
 - 🧠 **Biosignal Processing:** EEG, EMG, and other physiological signal analysis.
 - 👁️ **Computer Vision & Medical Image Processing:** Deep learning approaches for image analysis and segmentation.
-- ⚙️ **Embedded Systems & Electronics:** Hardware-software integration, firmware development, and circuit design.
 - 🤖 **Machine Learning & Deep Learning:** Applying intelligent algorithms to biomedical and real-world problems.
 - 🦾 **Human-Computer Interaction:** Assistive technologies and human-centered device design.
 
@@ -55,7 +52,6 @@ Check out my repositories for more!
 
 - Real-time biosignal processing and EEG-based applications.
 - Deep learning approaches for biomedical signal and image analysis.
-- Embedded systems and hardware-software integration.
 - Assistive technologies and human-centered engineering solutions.
 
 ---
